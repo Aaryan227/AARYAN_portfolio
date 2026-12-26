@@ -6,11 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Aspiring AI Developer and Python Backend Developer with proven experience in building 
-          RESTful APIs using Flask. Skilled in integrating databases and optimizing backend 
-          performance. Passionate about AI and Machine Learning, currently expanding expertise in deep 
-          learning and real-world ML applications. Seeking to contribute technical creativity and 
-          knowledge in AI-driven backend systems.
+          IT Team Leader and AI Engineer with experience across AI-powered
+          applications, Python backend development, REST APIs, and Java. I
+          coordinate engineering work across AI, backend, and frontend teams,
+          and I build scalable backends, agentic AI solutions, RAG applications,
+          and workflow automation.
         </p>
       </div>
     </div>

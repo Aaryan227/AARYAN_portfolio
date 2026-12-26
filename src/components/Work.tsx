@@ -5,16 +5,30 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "City Buddy",
-    category: "Full Stack Application",
-    tools: "Python, Web Technologies, Database",
-    image: "/images/Solidx.png",
+    title: "Autonomous AI Software Developer",
+    category: "AI Platform",
+    tools: "Python, FastAPI, Next.js, AI/LLMs",
+    description:
+      "Building a platform that turns software requirements into system architecture, database schemas, API specifications, and starter code through a modular generation workflow.",
+    image: "/images/sapphire.png",
+    link: "https://github.com/Aaryan227/AI-Autonomous-software-developer",
   },
   {
-    title: "AI Raspberry Pi Car",
-    category: "AI & Hardware",
-    tools: "Python, Machine Learning, IoT",
-    image: "/images/radix.png",
+    title: "ZeGenX Website RAG Chatbot",
+    category: "RAG Application",
+    tools: "Python, Ollama, RAG, LLMs",
+    description:
+      "Developed a website-focused conversational assistant that retrieves relevant information with RAG and generates contextual responses using Ollama for local LLM inference.",
+    image: "/images/bond.png",
+    link: "https://github.com/Aaryan227/service_ai_chatbot",
+  },
+  {
+    title: "MindJump AI",
+    category: "Browser Extension · In Progress",
+    tools: "JavaScript, Browser APIs, AI/LLMs",
+    description:
+      "Designing a browser extension for contextual AI assistance and productivity workflows, with a local-first privacy model, optional synchronization, and support for multiple AI providers.",
+    image: "/images/Maxlife.png",
   },
 ];
 
@@ -90,6 +104,9 @@ const Work = () => {
                         <p className="carousel-category">
                           {project.category}
                         </p>
+                        <p className="carousel-description">
+                          {project.description}
+                        </p>
                         <div className="carousel-tools">
                           <span className="tools-label">Tools & Features</span>
                           <p>{project.tools}</p>
@@ -97,7 +114,11 @@ const Work = () => {
                       </div>
                     </div>
                     <div className="carousel-image-wrapper">
-                      <WorkImage image={project.image} alt={project.title} />
+                      <WorkImage
+                        image={project.image}
+                        alt={project.title}
+                        link={project.link}
+                      />
                     </div>
                   </div>
                 </div>

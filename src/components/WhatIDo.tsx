@@ -87,22 +87,24 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
 
             <div className="what-content-in">
-              <h3>AI & ML</h3>
-              <h4>Building Intelligent Systems</h4>
+              <h3>AI ENGINEERING</h3>
+              <h4>Agentic AI, RAG & LLMs</h4>
               <p>
-                Expanding expertise in deep learning, LLMs, and real-world ML applications 
-                to drive technical creativity in AI-driven backends.
+                Building agentic AI solutions, RAG applications, and LLM
+                workflows with local inference and production-minded
+                implementation.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">Agentic AI</div>
+                <div className="what-tags">RAG</div>
+                <div className="what-tags">LLMs</div>
+                <div className="what-tags">Ollama</div>
+                <div className="what-tags">Vertex AI</div>
                 <div className="what-tags">TensorFlow</div>
                 <div className="what-tags">PyTorch</div>
                 <div className="what-tags">Scikit-learn</div>
-                <div className="what-tags">Vertex AI</div>
-                <div className="what-tags">Python</div>
-                <div className="what-tags">Pandas</div>
-                <div className="what-tags">Machine Learning</div>
-                <div className="what-tags">Data Science</div>
+                <div className="what-tags">ChromaDB</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -127,21 +129,25 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
             <div className="what-content-in">
               <h3>BACKEND</h3>
-              <h4>Scalable Server Architecture</h4>
+              <h4>Python APIs & System Design</h4>
               <p>
-                Designing robust APIs and microservices. From CMS platforms to
-                complex business logic, I build backends that scale securely.
+                Designing REST APIs, backend services, and integrations with
+                Python, Flask, FastAPI, and Java, focused on maintainability,
+                scalability, and reliable delivery.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Python</div>
+                <div className="what-tags">Java</div>
                 <div className="what-tags">Flask</div>
                 <div className="what-tags">FastAPI</div>
-                <div className="what-tags">MongoDB</div>
-                <div className="what-tags">PostgreSQL</div>
-                <div className="what-tags">MySQL</div>
                 <div className="what-tags">REST APIs</div>
+                <div className="what-tags">PostgreSQL</div>
+                <div className="what-tags">MongoDB</div>
+                <div className="what-tags">MySQL</div>
                 <div className="what-tags">Docker</div>
+                <div className="what-tags">n8n</div>
+                <div className="what-tags">Next.js</div>
               </div>
               <div className="what-arrow"></div>
             </div>

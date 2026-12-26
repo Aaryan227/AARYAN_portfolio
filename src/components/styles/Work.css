@@ -88,6 +88,15 @@
   font-size: 16px;
 }
 
+.carousel-description {
+  font-weight: 300;
+  color: #d4d4d4;
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: 520px;
+}
+
 .carousel-tools {
   margin-top: 16px;
 }
@@ -315,6 +324,10 @@
 
   .carousel-details h4 {
     font-size: 20px;
+  }
+
+  .carousel-description {
+    font-size: 13px;
   }
 
   .carousel-content {
